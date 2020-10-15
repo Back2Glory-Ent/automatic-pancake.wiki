@@ -1,0 +1,1 @@
+Love is God and My Goddess Love
